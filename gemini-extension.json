@@ -1,0 +1,12 @@
+{
+  "name": "band-traveler",
+  "version": "1.0.0",
+  "description": "Connect Gemini to Band Traveler to read and update band tours, itineraries, gigs, hotels, setlists, and merch.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "band-traveler": {
+      "description": "Band Traveler remote MCP server (OAuth 2.1, Streamable HTTP)",
+      "httpUrl": "https://mcp.bandtraveler.com"
+    }
+  }
+}
